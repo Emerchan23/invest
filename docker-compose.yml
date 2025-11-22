@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      # Volume externo para banco de dados SQLite
+      - ./database:/database
+    environment:
+      - NODE_ENV=production
+      - DATABASE_PATH=/database
+    restart: unless-stopped

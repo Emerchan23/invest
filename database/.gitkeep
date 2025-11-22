@@ -1,0 +1,2 @@
+# Pasta separada para banco de dados SQLite
+# Esta pasta contém o banco de dados e será um volume externo no Docker
